@@ -100,7 +100,7 @@ Register 5 also holds refrigerant leak detection and the disinfection timer. The
 | Compressor frequency | 100 | Hz |
 | Water inlet temperature (Tw_in) | 104 | °C |
 | Heat exchanger outlet temperature (Tw_out) | 105 | °C |
-| Condenser temperature (T3) | 106 | °C |
+| Heat exchanger temperature (T3) | 106 | °C |
 | Outdoor temperature (T4) | 107 | °C |
 | Discharge temperature (Tp) | 108 | °C |
 | Suction temperature (Th) | 109 | °C |

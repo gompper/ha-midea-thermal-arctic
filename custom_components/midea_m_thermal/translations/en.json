@@ -162,7 +162,7 @@
         "name": "Heat exchanger outlet temperature"
       },
       "condenser_temperature": {
-        "name": "Condenser temperature"
+        "name": "Heat exchanger temperature (T3)"
       },
       "discharge_temperature": {
         "name": "Discharge temperature"
