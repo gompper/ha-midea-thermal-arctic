@@ -162,7 +162,7 @@
         "name": "Wärmetauscher-Austrittstemperatur"
       },
       "condenser_temperature": {
-        "name": "Verflüssigertemperatur"
+        "name": "Wärmetauschertemperatur (T3)"
       },
       "discharge_temperature": {
         "name": "Heißgastemperatur"
